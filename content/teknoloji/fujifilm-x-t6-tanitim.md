@@ -1,6 +1,6 @@
 ---
 title: "Fujifilm X-T6 Tanıtıldı: Altıncı Neslin İlk Kamerası"
-date: 2026-12-04T13:00:00+03:00
+date: 2026-12-04T12:00:00+03:00
 konu: "Kamera"
 draft: false
 image: "/images/uploads/fujifilm-x-t6.jpg"
