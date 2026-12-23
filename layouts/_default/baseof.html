@@ -48,7 +48,7 @@
   {{- $baslangic := (time .Params.tarih).Format "2006-01-02" }}
   {{- $bitis := $baslangic }}
   {{- with (.Params.bitis | default .Params.tarih_bitis) }}{{ $bitis = (time .).Format "2006-01-02" }}{{ end }}
-  {{- $etkinlik := dict "@context" "https://schema.org" "@type" "Event" "name" $ad "description" $aciklama "image" (slice $gorsel) "url" .Permalink "startDate" $baslangic "endDate" $bitis "eventStatus" "https://schema.org/EventScheduled" "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode" "location" (dict "@type" "Place" "name" .Params.mekan "address" (dict "@type" "PostalAddress" "addressLocality" "İstanbul" "addressCountry" "TR")) }}
+  {{- $etkinlik := dict "@context" "https://schema.org" "@type" "Event" "name" $ad "description" $aciklama "image" (slice $gorsel) "url" .Permalink "startDate" $baslangic "endDate" $bitis "eventStatus" "https://schema.org/EventScheduled" "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode" "location" (dict "@type" "Place" "name" .Params.mekan "address" (dict "@type" "PostalAddress" "addressLocality" (.Params.sehir | default "İstanbul") "addressCountry" "TR")) }}
   {{- /* Sanatçı: "sanatci" alanı (tek isim ya da liste) */}}
   {{- with .Params.sanatci }}
   {{- $sanatcilar := slice }}
