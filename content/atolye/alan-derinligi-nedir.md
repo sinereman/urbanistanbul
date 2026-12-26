@@ -5,7 +5,7 @@ konu: "Fotoğrafçılık"
 image: "/images/uploads/alan-derinligi-kapak.jpg"
 foto_yon: "yatay"
 draft: false
-description: "Alan derinliği, netliğin kapladığı hacimdir. Diyafram, odak uzaklığı, konu mesafesi ve sensör boyutu bu hacmi nasıl inceltip kalınlaştırır? Sayfa, dergi ve kitap benzetmesiyle, laboratuvar görselleriyle anlatıyoruz."
+description: "Alan derinliği, netliğin kapladığı hacimdir. Diyafram, odak uzaklığı, konu mesafesi ve sensör boyutu bu hacmi nasıl inceltip kalınlaştırır? Sayfa, dergi, kitap ve kitaplık benzetmesiyle, laboratuvar görselleriyle anlatıyoruz."
 ---
 
 Yazar: B. Batıkan KURŞAT
@@ -36,15 +36,17 @@ Yukarıdaki görselde yeşil kutu, 85 mm'lik bir lensin f/2,8 diyaframda ve 4 me
 
 Alan derinliğini anlatmanın en sezgisel yolu, bu hacmi elimizde tuttuğumuz bir şeye benzetmek.
 
-**Sığ alan derinliği bir sayfadır.** İnce, tek bir yaprak. Netlik yalnızca o yaprağın üzerinde yaşar; bir adım önü ya da bir adım arkası bulanıktır. Portre fotoğrafçılarının f/1,4'te aradığı şey budur.
+**f/0,95 – f/1,2 bir sayfadır.** İnce, tek bir yaprak. Netlik yalnızca o yaprağın üzerinde yaşar; bir adım önü ya da bir adım arkası bulanıktır. En parlak portre lenslerinin, gece sokaklarında tam açık çekilen karelerin dünyası.
 
-**Orta alan derinliği bir dergidir.** Birkaç yüz sayfa, avuç içinde tutulabilir bir kalınlık. Bir insanın yüzü ve omuzları rahatça sığar, arka plan hâlâ ayrışır ama tanınabilir kalır. Sokak fotoğrafının sevdiği aralık genellikle burasıdır.
+**f/1,4 bir dergidir.** Hâlâ ince, ama artık birkaç yaprağın üst üste binmesi. Portre fotoğrafçılarının en sevdiği kalınlık: göz net, kulak yumuşamaya başlıyor, arka plan erimiş.
 
-**Derin alan derinliği bir kitaptır.** Kalın, ağır, içine bir sokağın tamamını alabilen bir cilt. Mimari ve manzara fotoğrafı bu kalınlığı ister.
+**f/2,8 bir kitaptır.** Elde tutulan, ağırlığı hissedilen bir cilt. Bir yüz baştan sona, bir insan çoğu zaman tamamen sığar; arka plan ayrışır ama tanınabilir kalır.
 
-![Sayfa, dergi, kitap: diyafram kısıldıkça net alan kalınlaşır](/images/uploads/alan-derinligi-sayfa-dergi-kitap.jpg)
+**f/4 ve sonrası ard arda dizilmiş kitaplardır.** Önce birkaç kitap yan yana, f/8'de bir raf, f/11 – f/16'da koca bir kitaplık. Sokak, mimari ve manzara fotoğrafı bu kalınlığı ister.
 
-Görselde aynı sahne, aynı lens ve aynı uzaklık var. Değişen tek şey diyafram. Solda makinenin gördüğü kare, sağda netliğin kapladığı hacim. f/1,4'te yaklaşık 18 santimetrelik bir sayfa, f/5,6'da 73 santimetrelik bir dergi, f/16'da ise 2 metreyi aşan bir kitap.
+![Sayfa, dergi, kitap, ard arda kitaplar: diyafram kısıldıkça net alan kalınlaşır](/images/uploads/alan-derinligi-sayfa-dergi-kitap.jpg)
+
+Görselde aynı sahne, aynı lens ve aynı uzaklık var. Değişen tek şey diyafram. Solda makinenin gördüğü kare, sağda netliğin kapladığı hacim. f/1,2'de yaklaşık 16 santimetrelik bir sayfa, f/1,4'te 18 santimetrelik bir dergi, f/2,8'de 36 santimetrelik bir kitap, f/5,6'da ise 73 santimetreye ulaşan ard arda dizilmiş kitaplar. Sayfa ile dergi arasındaki fark küçük görünebilir; ama portrede o birkaç santimetre, gözün net kulağın yumuşak olması demektir.
 
 Fotoğraf çekerken yapacağınız her ayar, aslında bu yaprağı inceltmek ya da kalınlaştırmak, bir de onu sahnenin içinde ileri geri taşımaktır.
 
@@ -98,7 +100,7 @@ Odak halkasını çevirdiğinizde aslında yeşil kutuyu sahnenin içinde ileri 
 
 ![Netlik uzaklaştıkça net alan hem kayar hem kalınlaşır](/images/uploads/alan-derinligi-odak-kaydirma.jpg)
 
-Aynı 50 mm lens ve aynı f/2,8 diyaframla netliği 2,5 metreye koyduğunuzda yaklaşık 41 santimetrelik bir sayfa elde edersiniz. 5 metreye taşıdığınızda bu sayfa 1,7 metrelik bir dergiye, 9 metreye taşıdığınızda 6 metrelik bir kitaba dönüşür.
+Aynı 50 mm lens ve aynı f/2,8 diyaframla netliği 2,5 metreye koyduğunuzda yaklaşık 41 santimetrelik bir kitap elde edersiniz. 5 metreye taşıdığınızda bu kitap 1,7 metrelik bir rafa, 9 metreye taşıdığınızda 6 metrelik bir kitaplığa dönüşür. Diyafram hiç değişmedi; yalnızca mesafe.
 
 **Konu uzaklaştıkça alan derinliği hızla artar.** Kabaca, mesafeyi iki katına çıkarmak net alanı dört katına çıkarır. Bu yüzden makro fotoğrafçılık milimetrelerle uğraşan bir iştir: lens konuya birkaç santimetre yaklaştığında f/16'da bile sayfa bir kâğıt kalınlığına iner.
 
@@ -120,7 +122,7 @@ Değişen, net alanın dışında kalan dünyadır. Uzun lens arka planı hem b�
 
 ## Dört Etken, Tek Tablo Yerine Tek Cümle
 
-Alan derinliğini kalınlaştıran, yani sayfayı dergiye, dergiyi kitaba çeviren şeyler şunlardır:
+Alan derinliğini kalınlaştıran, yani sayfayı dergiye, dergiyi kitaba, kitabı rafa çeviren şeyler şunlardır:
 
 **Diyaframı kısmak.** f/1,4'ten f/16'ya gittikçe ışık konisi daralır, net alan kalınlaşır. En doğrudan, en kontrol edilebilir etken budur.
 
@@ -140,11 +142,11 @@ Alan derinliğinin bir de uç noktası var. Geniş açılı bir lensle diyafram�
 
 ![Hiperfokal mesafede net alan yakından sonsuza kadar uzanır](/images/uploads/alan-derinligi-hiperfokal.jpg)
 
-24 mm'lik bir lens f/8'de yaklaşık 2,4 metrelik bir hiperfokal mesafeye sahiptir. Netliği oraya koyduğunuzda, 1,2 metreden ufka kadar her şey net olur. Netliğin ön sınırı, hiperfokal mesafenin yarısına iner. Bu artık bir kitap değil, bir kitaplıktır.
+24 mm'lik bir lens f/8'de yaklaşık 2,4 metrelik bir hiperfokal mesafeye sahiptir. Netliği oraya koyduğunuzda, 1,2 metreden ufka kadar her şey net olur. Netliğin ön sınırı, hiperfokal mesafenin yarısına iner. Bu artık bir kitap rafı bile değil, koca bir kütüphanedir.
 
 Sokak fotoğrafçılarının "bölge odaklama" dediği teknik budur. Netliği önceden ayarlarsınız, kamerayı gözünüze bile kaldırmadan çekersiniz; sahnenin önünüzden geçen her anı zaten yeşil kutunun içindedir. Manzara fotoğrafçıları için ise ön plandaki bir kaya ile arkadaki dağı aynı karede keskin tutmanın en temiz yoludur.
 
-Bir uyarı: Diyaframı sonuna kadar kısmak her zaman daha fazla netlik demek değildir. f/16 ve sonrasında ışığın dar açıklıkta kırınıma uğraması tüm kareyi hafifçe yumuşatmaya başlar. Net alan kalınlaşır ama sayfadaki yazılar biraz silikleşir. Çoğu lens için tatlı nokta f/5,6 ile f/11 arasındadır.
+Bir uyarı: Diyaframı sonuna kadar kısmak her zaman daha fazla netlik demek değildir. f/16 ve sonrasında ışığın dar açıklıkta kırınıma uğraması tüm kareyi hafifçe yumuşatmaya başlar. Net alan kalınlaşır ama sayfadaki yazılar biraz silikleşir. Çoğu lens için tatlı nokta f/4 ile f/8 arasındadır; yüksek çözünürlüklü krop sensörlerde f/4 – f/5,6'ya kayar.
 
 ---
 
@@ -156,7 +158,7 @@ Fotoğrafta neyin net olması gerektiğini önce kendinize sorun. Tek bir göz m
 
 Sonra o kalınlığı en ucuz yoldan elde edin. Bir yüzü arka plandan ayırmak istiyorsanız, diyaframı açmadan önce konuya biraz yaklaşmayı ve arka planla konunun arasındaki mesafeyi açmayı deneyin. Bir grubu net tutmak istiyorsanız diyaframı kısmadan önce herkesi aynı düzleme yakın dizmeyi deneyin. Bir sokağın tamamını istiyorsanız geniş açı, f/8 ve hiperfokal mesafe sizin dostunuzdur.
 
-Ve son olarak, yaprağı nereye koyduğunuza dikkat edin. f/1,4'te 18 santimetrelik bir sayfa, bir yüzün burnu ile kulakları arasındaki mesafeden kısadır. Bu yüzden sığ alan derinliğiyle çekilen portrelerde netlik, istisnasız, kameraya yakın olan göze konur.
+Ve son olarak, yaprağı nereye koyduğunuza dikkat edin. 85 mm f/1,4 ile 1,5 metreden çekilen yakın bir portrede net alan yalnızca 2,5 santimetre civarındadır; burnun ucu ile göz arasındaki mesafeden bile kısa. Bu yüzden sığ alan derinliğiyle çekilen portrelerde netlik, istisnasız, kameraya yakın olan göze konur.
 
 Alan derinliği, kameranın dünyayı nasıl gördüğünden çok, fotoğrafçının izleyiciye neye bakmasını söylediğiyle ilgilidir. Net olan, fotoğrafın cümlesidir. Bulanık olan ise o cümlenin geçtiği yer.
 

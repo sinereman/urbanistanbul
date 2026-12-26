@@ -74,9 +74,9 @@ Diyaframın ikinci, belki de daha görünür görevi **alan derinliğini** belir
 
 Delik büyüdükçe lense giren ışık daha geniş bir koni oluşturur. Netlik düzleminden uzaklaşan noktalar sensörde daha büyük bulanıklık daireleri bırakır ve net alan incelir. Delik küçüldükçe koni daralır, net alan kalınlaşır.
 
-![Diyafram kısıldıkça net alan kalınlaşır: sayfa, dergi, kitap](/images/uploads/diyafram-alan-derinligi.jpg)
+![Diyafram kısıldıkça net alan kalınlaşır: sayfa, dergi, kitap, ard arda kitaplar](/images/uploads/diyafram-alan-derinligi.jpg)
 
-Görseldeki yeşil kutular, 85 mm'lik bir lensle 4 metredeki bir konuya odaklandığımızda netliğin kapladığı hacmi gösteriyor. f/1,4'te yaklaşık 18 santimetrelik bir **sayfa**: bir yüzün yalnızca bir kısmı net. f/5,6'da 73 santimetrelik bir **dergi**: bir insan rahatça sığıyor. f/16'da 2 metreyi aşan bir **kitap**: çevresiyle birlikte bütün bir sahne.
+Görseldeki yeşil kutular, 85 mm'lik bir lensle 4 metredeki bir konuya odaklandığımızda netliğin kapladığı hacmi gösteriyor. f/1,2'de yaklaşık 16 santimetrelik bir **sayfa**, f/1,4'te 18 santimetrelik bir **dergi**: yüzün yalnızca bir kısmı net. f/2,8'de 36 santimetrelik bir **kitap**: yüz baştan sona sığıyor. f/5,6'da 73 santimetre, yani **ard arda dizilmiş kitaplar**: bir insan rahatça sığıyor. f/11 – f/16'da bu raf, çevresiyle birlikte bütün bir sahneyi kapsayan bir kitaplığa dönüşür.
 
 Bu benzetmeyi ve alan derinliğini etkileyen diğer faktörleri [Alan Derinliği Nedir?](/atolye/alan-derinligi-nedir/) yazısında üç boyutlu görsellerle derinlemesine işledik.
 
